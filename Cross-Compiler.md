@@ -7,7 +7,7 @@ _All the information that you will find on this wiki page comes from [the osdev 
 
 _All those steps are for a Linux Host (Fedora in my case)_
 
-_First you need to install required dependencies:
+_First you need to install required dependencies:_
 
 `sudo dnf install gcc gcc-c++ make bison flex gmp-devel libmpc-devel mpfr-devel texinfo isl-devel`
 
