@@ -83,3 +83,15 @@ _Check first that your new bin directory is NOT in your $PATH variable, if your 
 `make install-gcc`
 
 `make install-target-libgcc`
+
+## Check that everything compiled correctly
+
+`~/opt/cross/bin/$TARGET-gcc --version`
+
+_This should give you a nice message:_
+
+> i686-elf-gcc (GCC) 15.0.0 20240513 (experimental)  
+> Copyright (C) 2024 Free Software Foundation, Inc.  
+> This is free software; see the source for copying conditions.  There is NO  
+> warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
+
