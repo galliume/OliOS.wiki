@@ -3,6 +3,8 @@
 _To compile OliOS (and any OS), we need to have a cross compilers (a compiler able to compile our OS from our host OS without using any dependencies from the host OS. That's why we need to setup a "standalone" compiling toolchain.
 The cross compiler toolchain needs those three tools: Binutils, Binutils GDB and GCC_
 
+_All the information that you will find on this wiki page comes from [the osdev wiki](https://wiki.osdev.org/), specifically this [page](https://wiki.osdev.org/GCC_Cross-Compiler). This wiki is a short sum up of the steps I did for OliOS, you will find a lot more information on this wiki. All those steps are for a Linux Host (Fedora in my case)_
+
 _First, you need to prepare your folders. Don't try to install your cross compiler in /usr/bin, this is not meant to replace your local compiler at all. It will not be compatible as we will target a different platform (yours!)_
 
 _For example, you can create an "opt" folder in your home, with a cross directory (where your cross compiler bin will be) and a src directory where you will clone the binutils, binutils gdb and gcc sources:_
@@ -22,6 +24,15 @@ _Then you can clone the different sources:_
 `git clone git://sourceware.org/git/binutils-gdb.git`
 
 `git clone git://gcc.gnu.org/git/gcc.git`
+
+_Before compiling all those nice stuff, prepare some variables to ease the process (update accordingly to your preferences).
+This will install everything in your ~/opt/cross with the i686-elf target (If you don't know what it is, stop there and see the link given below):_
+
+`export PREFIX="$HOME/opt/cross"`
+
+`export TARGET=i686-elf`
+
+`export PATH="$PREFIX/bin:$PATH"`
 
 ## Binutils
 
