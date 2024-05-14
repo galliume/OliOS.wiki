@@ -32,7 +32,7 @@ _Then you can clone the different sources:_
 `git clone git://gcc.gnu.org/git/gcc.git`
 
 _Before compiling all those nice stuff, prepare some variables to ease the process (update accordingly to your preferences).
-This will install everything in your ~/opt/cross with the i686-elf target (If you don't know what it is, stop there and see the link given below):_
+This will install everything in your ~/opt/cross with the i686-elf target (If you don't know what it is, stop there and read more on [the osdev wiki](https://wiki.osdev.org/)):_
 
 `export PREFIX="$HOME/opt/cross"`
 
