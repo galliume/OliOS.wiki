@@ -95,3 +95,18 @@ _This should give you a nice message:_
 > This is free software; see the source for copying conditions.  There is NO  
 > warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  
 
+## Ease of use
+
+_You could add this to your .bashrc and call your new cross compiler with $TARGET-gcc:_
+
+`export PATH="$HOME/opt/cross/bin:$PATH"`
+
+_But I prefer a simple alias in .bashrc:_
+
+`alias oli_i686_gcc="~/opt/cross/bin/i686-elf-gcc"`  
+`alias oli_i686_gpp="~/opt/cross/bin/i686-elf-g++"`  
+`alias oli_i686_gdb="~/opt/cross/bin/i686-elf-gdb"`  
+
+_So when I type oli_ and then tab/tab it I have all my commands_
+
+
