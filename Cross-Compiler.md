@@ -109,10 +109,10 @@ _But I prefer a simple alias in .bashrc:_
 
 _So when I type oli\_ and then tab/tab it I have all my commands:_
 
-`lugh@lugh:~/opt/src/build-gcc$ oli_i686_g`  
+`dummy@dummy:~/opt/src/build-gcc$ oli_i686_g`  
 `oli_i686_gcc  oli_i686_gdb  oli_i686_gpp`
 
-`lugh@lugh:~/opt/src/build-gcc$ oli_i686_gcc --version`
+`dummy@dummy:~/opt/src/build-gcc$ oli_i686_gcc --version`
 
 `i686-elf-gcc (GCC) 15.0.0 20240513 (experimental)`  
 `Copyright (C) 2024 Free Software Foundation, Inc.`  
