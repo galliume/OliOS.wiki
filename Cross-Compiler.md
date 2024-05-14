@@ -42,6 +42,44 @@ This will install everything in your ~/opt/cross with the i686-elf target (If yo
 
 ## Binutils
 
+_To compile binutils from sources do those steps, and verify that each step are done sucessfully and not stopped by an error:_
+
+`cd ~/opt/src`
+ 
+`mkdir build-binutils && cd build-binutils`
+
+`../binutils/configure --target=$TARGET --prefix="$PREFIX" --with-sysroot --disable-nls --disable-werror`
+
+`make`
+
+`make install`
+
 ## Binutils GDB
 
+_To compile binutils GDB from sources do those steps, and verify that each step are done sucessfully and not stopped by an error:_
+
+`../gdb/configure --target=$TARGET --prefix="$PREFIX" --disable-werror`
+
+`make all-gdb`
+
+`make install-gdb`
+
 ## GCC
+
+_Check first that your new bin directory is NOT in your $PATH variable, if your path appears in it it's not good, remove it before continuing:_
+
+`echo $PATH | grep "opt/cross"`
+
+`cd ~/opt/src`
+ 
+`mkdir build-gcc && cd build-gcc`
+
+`../gcc/configure --target=$TARGET --prefix="$PREFIX" --disable-nls --enable-languages=c,c++ --without-headers`
+
+`make all-gcc`
+
+`make all-target-libgcc`
+
+`make install-gcc`
+
+`make install-target-libgcc`
