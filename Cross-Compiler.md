@@ -7,7 +7,11 @@ _All the information that you will find on this wiki page comes from [the osdev 
 
 _All those steps are for a Linux Host (Fedora in my case)_
 
-_First, you need to prepare your folders. Don't try to install your cross compiler in /usr/bin, this is not meant to replace your local compiler at all. It will not be compatible as we will target a different platform (yours!)_
+_First you need to install required dependencies:
+
+`sudo dnf install gcc gcc-c++ make bison flex gmp-devel libmpc-devel mpfr-devel texinfo isl-devel`
+
+_Then, you need to prepare your folders. Don't try to install your cross compiler in /usr/bin, this is not meant to replace your local compiler at all. It will not be compatible as we will target a different platform (yours!)_
 
 _For example, you can create an "opt" folder in your home, with a cross directory (where your cross compiler bin will be) and a src directory where you will clone the binutils, binutils gdb and gcc sources:_
 
