@@ -107,6 +107,17 @@ _But I prefer a simple alias in .bashrc:_
 `alias oli_i686_gpp="~/opt/cross/bin/i686-elf-g++"`  
 `alias oli_i686_gdb="~/opt/cross/bin/i686-elf-gdb"`  
 
-_So when I type oli\_ and then tab/tab it I have all my commands_
+_So when I type oli\_ and then tab/tab it I have all my commands:_
+
+`lugh@lugh:~/opt/src/build-gcc$ oli_i686_g`  
+`oli_i686_gcc  oli_i686_gdb  oli_i686_gpp`
+
+`lugh@lugh:~/opt/src/build-gcc$ oli_i686_gcc --version`
+
+`i686-elf-gcc (GCC) 15.0.0 20240513 (experimental)`  
+`Copyright (C) 2024 Free Software Foundation, Inc.`  
+`This is free software; see the source for copying conditions.  There is NO`  
+`warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.`  
+
 
 
