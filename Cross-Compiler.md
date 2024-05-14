@@ -5,7 +5,7 @@ The cross compiler toolchain needs those three tools: Binutils, Binutils GDB and
 
 **_All the information that you will find on this wiki page comes from [the osdev wiki](https://wiki.osdev.org/), specifically this [page](https://wiki.osdev.org/GCC_Cross-Compiler). This wiki is a short sum up of the steps I did for OliOS, you will find a lot more information on this wiki._**
 
-**_All those steps are for a Linux Host (Fedora in my case)_**
+**_All those steps are for a Linux host, Fedora in my case_**
 
 _First you need to install required dependencies:_
 
